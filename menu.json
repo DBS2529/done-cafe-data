@@ -4,7 +4,7 @@
   "whatsappNumber": "963984533759",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-20T17:55:24.124Z",
+  "updatedAt": "2026-12-20T17:56:02.307Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -14,8 +14,8 @@
           "id": "item-espresso",
           "name": "إسبريسو",
           "description": "شوت إسبريسو غني بكريما ذهبية فاخرة",
-          "basePrice": 15000,
-          "price": 15000,
+          "basePrice": 2000,
+          "price": 2000,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/90MrFgB8/espresso.webp",
@@ -63,6 +63,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/gJGx12X4/tea.webp",
+          "available": true
+        },
+        {
+          "id": "item-1797789360956-117",
+          "name": "سفن اب",
+          "description": "",
+          "basePrice": 2222,
+          "price": 2222,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
@@ -126,9 +137,9 @@
           "name": "كوكيز بالشوكولاتة",
           "description": "كوكيز ساخن بالفخار مغطى بصوص الشوكولاتة الذائبة",
           "basePrice": 30000,
-          "price": 30000,
-          "offerActive": false,
-          "discountPercent": 0,
+          "price": 15000,
+          "offerActive": true,
+          "discountPercent": 50,
           "image": "https://i.postimg.cc/cHTvWGf8/cookie.webp",
           "available": true
         },
@@ -141,7 +152,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/kG4BXYy4/donuts.webp",
-          "available": true
+          "available": false
         }
       ]
     }
