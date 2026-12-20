@@ -1,0 +1,149 @@
+{
+  "restaurantName": "Done Coffee & Snacks",
+  "currency": "ل.س",
+  "whatsappNumber": "963944418771",
+  "instagramUrl": "https://instagram.com",
+  "deliveryFee": 0,
+  "updatedAt": "2026-12-20T17:38:00.000Z",
+  "categories": [
+    {
+      "id": "cat-hot",
+      "name": "مشروبات ساخنة",
+      "items": [
+        {
+          "id": "item-espresso",
+          "name": "إسبريسو",
+          "description": "شوت إسبريسو غني بكريما ذهبية فاخرة",
+          "basePrice": 15000,
+          "price": 15000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/90MrFgB8/espresso.webp",
+          "available": true
+        },
+        {
+          "id": "item-cappuccino",
+          "name": "كابتشينو",
+          "description": "إسبريسو مع حليب مبخر ورغوة كثيفة ناعمة",
+          "basePrice": 22000,
+          "price": 22000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/QtjFvdKD/cappuccino.webp",
+          "available": true
+        },
+        {
+          "id": "item-hot-chocolate",
+          "name": "هوت شوكليت",
+          "description": "شوكولاتة ساخنة غنية مع كريمة مخفوقة ومارشميلو",
+          "basePrice": 25000,
+          "price": 20000,
+          "offerActive": true,
+          "discountPercent": 20,
+          "image": "https://i.postimg.cc/hvjfPZ0Y/hot-chocolate.webp",
+          "available": true
+        },
+        {
+          "id": "item-turkish-coffee",
+          "name": "قهوة تركية",
+          "description": "قهوة عربية/تركية محضرة على نار هادئة بوجه غني",
+          "basePrice": 12000,
+          "price": 12000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/nzTXxfB6/turkish-coffee.webp",
+          "available": true
+        },
+        {
+          "id": "item-tea",
+          "name": "شاي",
+          "description": "شاي أحمر ساخن مخدر على أصوله مع أوراق النعناع الطازج",
+          "basePrice": 10000,
+          "price": 10000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/gJGx12X4/tea.webp",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-cold",
+      "name": "مشروبات باردة",
+      "items": [
+        {
+          "id": "item-spanish-latte",
+          "name": "آيس سبانش لاتيه",
+          "description": "طبقات إسبريسو وحليب مكثف محلى مع ثلج منعش",
+          "basePrice": 28000,
+          "price": 28000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/hv5hJ8Cy/spanish-latte.webp",
+          "available": true
+        },
+        {
+          "id": "item-iced-americano",
+          "name": "آيس أمريكانو",
+          "description": "إسبريسو مزدوج بارد مع مكعبات الثلج المنعشة",
+          "basePrice": 18000,
+          "price": 18000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/brBdG066/iced-americano.webp",
+          "available": true
+        },
+        {
+          "id": "item-caramel-frappe",
+          "name": "فرابتشينو كراميل",
+          "description": "قهوة مثلجة مخفوقة مع كريمة وصوص كراميل ذهبي",
+          "basePrice": 32000,
+          "price": 32000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/PxKCHn1p/caramel-frappe.webp",
+          "available": true
+        }
+      ]
+    },
+    {
+      "id": "cat-sweets",
+      "name": "حلويات ومعجنات",
+      "items": [
+        {
+          "id": "item-croissant",
+          "name": "كرواسون زبدة",
+          "description": "كرواسون فرنسي طازج ومقرمش مخبوز يومياً",
+          "basePrice": 18000,
+          "price": 18000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/4ydmN21y/croissant.webp",
+          "available": true
+        },
+        {
+          "id": "item-cookie",
+          "name": "كوكيز بالشوكولاتة",
+          "description": "كوكيز ساخن بالفخار مغطى بصوص الشوكولاتة الذائبة",
+          "basePrice": 30000,
+          "price": 30000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/cHTvWGf8/cookie.webp",
+          "available": true
+        },
+        {
+          "id": "item-donuts",
+          "name": "دونات طازج",
+          "description": "دونات محضرة يومياً بتغطية الشوكولاتة أو السكر",
+          "basePrice": 15000,
+          "price": 15000,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/kG4BXYy4/donuts.webp",
+          "available": true
+        }
+      ]
+    }
+  ]
+}
