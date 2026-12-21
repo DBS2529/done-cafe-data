@@ -4,7 +4,7 @@
   "whatsappNumber": "963984533759",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-21T18:08:53.498Z",
+  "updatedAt": "2026-12-21T21:24:57.075Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -354,7 +354,7 @@
           "price": 400,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "https://i.postimg.cc/hvt00pQS/44a-energy-drink-redbull-can.webp",
+          "image": "https://i.postimg.cc/VL7d5MyG/02-red-bull-blue-edition-can.webp",
           "available": true
         },
         {
@@ -365,18 +365,7 @@
           "price": 350,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "https://i.postimg.cc/GtmjjqTY/45a-lipton-ice-tea-peach-can.webp",
-          "available": true
-        },
-        {
-          "id": "item-canned-iced-tea-lemon",
-          "name": "آيس تي معلب (ليمون)",
-          "description": "ليبتون آيس تي بنكهة الليمون بارد",
-          "basePrice": 350,
-          "price": 350,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/90gYgZyD/45b-lipton-ice-tea-lemon-can.webp",
+          "image": "https://i.postimg.cc/DyfS26Nq/01-mandarin-ice-tea-peach-can.webp",
           "available": true
         },
         {
@@ -387,7 +376,7 @@
           "price": 350,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "https://i.postimg.cc/0jX0XD7p/46a-coca-cola-can.webp",
+          "image": "https://i.postimg.cc/qMmzgnf5/03-pepsi-classic-can.webp",
           "available": true
         },
         {
@@ -481,7 +470,7 @@
           "price": 400,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "",
+          "image": "https://i.postimg.cc/4N8mntkX/08-turkey-mixed-cheese-sandwich.webp",
           "available": true
         },
         {
