@@ -4,7 +4,7 @@
   "whatsappNumber": "963984533759",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-21T21:24:57.075Z",
+  "updatedAt": "2026-12-22T14:02:40.716Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -443,6 +443,50 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/SRxGGDYF/43-barbican.webp",
+          "available": true
+        },
+        {
+          "id": "item-1797947996058-czn",
+          "name": "ايس تي فريش",
+          "description": "ايس تي فريش بنكهة الليمون",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/g2BYX6Yt/05-iced-tea-lemon-cup.webp",
+          "available": true
+        },
+        {
+          "id": "item-1797948069374-une",
+          "name": "ايس تي فريش",
+          "description": "ايس تي فريش بنكهة المانغو",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/jSkswJsg/04-iced-tea-mango-cup.webp",
+          "available": true
+        },
+        {
+          "id": "item-1797948107132-xst",
+          "name": "ايس تي فريش",
+          "description": "ايس تي فريش بنكهة الدراق",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/7ZQxGTxn/07-iced-tea-peach-cup.webp",
+          "available": true
+        },
+        {
+          "id": "item-1797948141360-eqf",
+          "name": "ايس تي فريش",
+          "description": "ايس تي فريش بنكهة التوت",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/8zn1Jr1y/06-iced-tea-raspberry-cup.webp",
           "available": true
         }
       ]
