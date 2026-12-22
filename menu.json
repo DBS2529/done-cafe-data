@@ -4,7 +4,7 @@
   "whatsappNumber": "963984533759",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 0,
-  "updatedAt": "2026-12-22T14:02:40.716Z",
+  "updatedAt": "2026-12-22T14:04:10.667Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -447,7 +447,7 @@
         },
         {
           "id": "item-1797947996058-czn",
-          "name": "ايس تي فريش",
+          "name": "ايس تي فريش ليمون",
           "description": "ايس تي فريش بنكهة الليمون",
           "basePrice": 400,
           "price": 400,
@@ -458,7 +458,7 @@
         },
         {
           "id": "item-1797948069374-une",
-          "name": "ايس تي فريش",
+          "name": "ايس تي فريش مانغو",
           "description": "ايس تي فريش بنكهة المانغو",
           "basePrice": 400,
           "price": 400,
@@ -469,7 +469,7 @@
         },
         {
           "id": "item-1797948107132-xst",
-          "name": "ايس تي فريش",
+          "name": "ايس تي فريش دراق",
           "description": "ايس تي فريش بنكهة الدراق",
           "basePrice": 400,
           "price": 400,
@@ -480,7 +480,7 @@
         },
         {
           "id": "item-1797948141360-eqf",
-          "name": "ايس تي فريش",
+          "name": "ايس تي فريش توت",
           "description": "ايس تي فريش بنكهة التوت",
           "basePrice": 400,
           "price": 400,
