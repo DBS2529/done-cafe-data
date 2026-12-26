@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T18:57:20.426Z",
+  "updatedAt": "2026-12-26T19:00:03.296Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -228,6 +228,28 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/KjdPs38x/22.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798311564088-k3e",
+          "name": "نسكافيه بلاك",
+          "description": "نسكافيه بلاك نسلة",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1798311601289-qi7",
+          "name": "نسكافيه غولد",
+          "description": "نسكافيه غولد نسلة",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
