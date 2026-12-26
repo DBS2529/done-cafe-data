@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T10:16:03.804Z",
+  "updatedAt": "2026-12-26T10:19:56.215Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -167,7 +167,7 @@
         {
           "id": "item-tea",
           "name": "شاي",
-          "description": "شاي أحمر ساخن مخدر على أصوله",
+          "description": "شاي أحمر ساخن محضر على أصوله",
           "basePrice": 300,
           "price": 300,
           "offerActive": false,
@@ -509,6 +509,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/8zn1Jr1y/06-iced-tea-raspberry-cup.webp",
+          "available": true
+        },
+        {
+          "id": "item-1798280265627-mxx",
+          "name": "ليدي سوفت",
+          "description": "مشروب سوفت بخلطة خاصة",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
