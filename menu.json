@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T10:13:59.993Z",
+  "updatedAt": "2026-12-26T10:16:03.804Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -206,6 +206,28 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/KcBQyX9Z/17.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798280135459-ilf",
+          "name": "نسكافية ٣ب١",
+          "description": "",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1798280160536-7yw",
+          "name": "نسكافيه ٢ب١",
+          "description": "",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
