@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T20:45:34.528Z",
+  "updatedAt": "2026-12-26T20:46:41.930Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -664,6 +664,17 @@
           "id": "item-1798317931387-scx",
           "name": "كروسان بالاجبان",
           "description": "كروسان طازج محشو بالاجبان",
+          "basePrice": 500,
+          "price": 500,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1798317998774-5jt",
+          "name": "كروسان بالحبش",
+          "description": "كروسان طازج محشي بالحبش والاجبان",
           "basePrice": 500,
           "price": 500,
           "offerActive": false,
