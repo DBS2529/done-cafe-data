@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T19:19:45.829Z",
+  "updatedAt": "2026-12-26T19:37:21.073Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -332,7 +332,7 @@
           "price": 450,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "https://i.postimg.cc/Jnmxs11Z/35-iced-matcha.webp",
+          "image": "https://i.postimg.cc/wTjPJSSj/29.jpg",
           "available": true
         },
         {
@@ -343,7 +343,7 @@
           "price": 500,
           "offerActive": false,
           "discountPercent": 0,
-          "image": "https://i.postimg.cc/ZRZHWTTP/36-matcha-cloud.webp",
+          "image": "",
           "available": true
         },
         {
