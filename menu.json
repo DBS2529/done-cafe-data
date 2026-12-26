@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T09:01:25.581Z",
+  "updatedAt": "2026-12-26T09:33:12.313Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -631,7 +631,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/RCdsnnJf/02-brownies.webp",
-          "available": true
+          "available": false
         },
         {
           "id": "item-cookies",
@@ -642,7 +642,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/yYNfhY0X/03-cookies-skillet-clay-bowl.webp",
-          "available": true
+          "available": false
         },
         {
           "id": "item-ice-cream",
@@ -653,7 +653,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/8PCydPLw/04-ice-cream.webp",
-          "available": true
+          "available": false
         }
       ]
     },
