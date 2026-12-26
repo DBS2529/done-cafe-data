@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T10:19:56.215Z",
+  "updatedAt": "2026-12-26T10:27:38.196Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -360,7 +360,7 @@
         {
           "id": "item-milkshake",
           "name": "ميلك شيك",
-          "description": "ميلك شيك بارد وكريمي",
+          "description": "ميلك شيك بارد وكريمي بنكهة الشوكولا",
           "basePrice": 450,
           "price": 450,
           "offerActive": false,
@@ -515,6 +515,28 @@
           "id": "item-1798280265627-mxx",
           "name": "ليدي سوفت",
           "description": "مشروب سوفت بخلطة خاصة",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1798280618348-27c",
+          "name": "ايس شوكليت",
+          "description": "مشروب الشوكولا الباردة",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1798280755130-p3n",
+          "name": "ايس وايت موكا",
+          "description": "مزيج من الاسبريسو والحليب مع الشوكولا البيضاء",
           "basePrice": 450,
           "price": 450,
           "offerActive": false,
