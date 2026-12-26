@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-26T20:25:32.615Z",
+  "updatedAt": "2026-12-26T20:26:19.696Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -250,6 +250,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/g2cVtpGt/20.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798316776968-sdz",
+          "name": "اسبريسو كوبانا",
+          "description": "اسبريسو مع الكريمة",
+          "basePrice": 250,
+          "price": 250,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
