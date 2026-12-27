@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T14:15:58.754Z",
+  "updatedAt": "2026-12-27T15:35:58.249Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -618,8 +618,8 @@
         },
         {
           "id": "item-labneh-veggies-wrap",
-          "name": "راب لبنة بالخضار والزعتر",
-          "description": "راب لبنة كريمية مع خضار طازجة وزعتر",
+          "name": "كروسان  لبنة والزعتر",
+          "description": "كروسان طازج مع  لبنة كريمية مع وزعتر",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
@@ -629,8 +629,8 @@
         },
         {
           "id": "item-nutella-cake-wrap",
-          "name": "راب نوتيلا كيك",
-          "description": "راب محشو بشوكولاتة النوتيلا وقطع الكيك",
+          "name": "كروسان نوتيلا كيك",
+          "description": "كروسان طازج محشو بشوكولاتة النوتيلا وقطع الكيك",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
@@ -640,46 +640,13 @@
         },
         {
           "id": "item-kashkaval-muhammara-wrap",
-          "name": "راب قشقوان مع محمرة",
-          "description": "راب جبنة قشقوان ذائبة مع المحمرة اللذيذة",
+          "name": "كروسان اجبان مع محمرة",
+          "description": "كروسان طازج محشو  اجبان مع المحمرة اللذيذة",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/PrFSSs4t/10-kashkaval-muhammara-wrap.webp",
-          "available": true
-        },
-        {
-          "id": "item-zaatar-cheese-wrap",
-          "name": "راب زعتر مع جبنة",
-          "description": "راب زعتر وزيت مع جبنة طازجة",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/8zJt3KKG/11-zaatar-cheese-wrap.webp",
-          "available": true
-        },
-        {
-          "id": "item-1798317931387-scx",
-          "name": "كروسان بالاجبان",
-          "description": "كروسان طازج محشو بالاجبان",
-          "basePrice": 500,
-          "price": 500,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "",
-          "available": true
-        },
-        {
-          "id": "item-1798317998774-5jt",
-          "name": "كروسان بالحبش",
-          "description": "كروسان طازج محشي بالحبش والاجبان",
-          "basePrice": 500,
-          "price": 500,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "",
           "available": true
         }
       ]
@@ -689,17 +656,6 @@
       "name": "حلوى",
       "items": [
         {
-          "id": "item-mini-donuts-mixed",
-          "name": "ميني دونت (مشكل 3 نكهات)",
-          "description": "ميني دونت طازج بصوص الشوكولاتة واللوتس والفستق",
-          "basePrice": 500,
-          "price": 500,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/Hn66Gf1z/01a-mini-donuts-mixed-3flavors.webp",
-          "available": true
-        },
-        {
           "id": "item-mini-donuts-chocolate",
           "name": "ميني دونت شوكولاتة",
           "description": "ميني دونت طازج مغطى بصوص الشوكولاتة",
@@ -708,28 +664,6 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/nV2RQQ9H/01b-mini-donuts-chocolate.webp",
-          "available": true
-        },
-        {
-          "id": "item-mini-donuts-lotus",
-          "name": "ميني دونت لوتس",
-          "description": "ميني دونت طازج مغطى بصوص اللوتس",
-          "basePrice": 500,
-          "price": 500,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/7YLB1YSb/01c-mini-donuts-lotus.webp",
-          "available": true
-        },
-        {
-          "id": "item-mini-donuts-pistachio",
-          "name": "ميني دونت فستق",
-          "description": "ميني دونت طازج مغطى بصوص الفستق الحلبي",
-          "basePrice": 500,
-          "price": 500,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/nV2RQQ9z/01d-mini-donuts-pistachio.webp",
           "available": true
         },
         {
