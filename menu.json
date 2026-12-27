@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T14:13:13.390Z",
+  "updatedAt": "2026-12-27T14:15:51.412Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -585,8 +585,8 @@
       "items": [
         {
           "id": "item-halloumi-pesto",
-          "name": "حلوم بالبيستو",
-          "description": "ساندويش جبنة حلوم مشوية مع صوص البيستو",
+          "name": "كروسان حلوم بالبيستو",
+          "description": "كروسان طازج محشو  جبنة حلوم مشوية مع صوص البيستو",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
@@ -596,8 +596,8 @@
         },
         {
           "id": "item-turkey-cheese",
-          "name": "حبش مع الأجبان",
-          "description": "ساندويش شرائح الحبش المدخن مع تشكيلة أجبان",
+          "name": "كروسان حبش مع الأجبان",
+          "description": "كروسان طازج محشو شرائح الحبش المدخن مع تشكيلة أجبان",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
@@ -607,8 +607,8 @@
         },
         {
           "id": "item-three-cheese",
-          "name": "3 تشيز",
-          "description": "ساندويش محشو بمزيج غني من ثلاثة أنواع أجبان",
+          "name": "كروسان اجبان مع محمرة",
+          "description": "كروسان طازج محشو بالاجبان والمحمرة الشهية",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
