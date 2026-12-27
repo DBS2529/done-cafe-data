@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T15:35:58.249Z",
+  "updatedAt": "2026-12-27T15:51:44.811Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -640,8 +640,8 @@
         },
         {
           "id": "item-kashkaval-muhammara-wrap",
-          "name": "كروسان اجبان مع محمرة",
-          "description": "كروسان طازج محشو  اجبان مع المحمرة اللذيذة",
+          "name": "كروسان اجبان ",
+          "description": "كروسان طازج محشو  اجبان ",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
