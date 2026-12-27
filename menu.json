@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T17:56:47.267Z",
+  "updatedAt": "2026-12-27T17:57:57.892Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -740,7 +740,7 @@
         },
         {
           "id": "item-shisha-polo",
-          "name": "بولو",
+          "name": "مزايا بولو",
           "description": "أركيلة نكهة بولو المنعشة",
           "basePrice": 400,
           "price": 400,
@@ -751,7 +751,7 @@
         },
         {
           "id": "item-shisha-gum-mastika",
-          "name": "مسكة",
+          "name": "مزايا مسكة",
           "description": "أركيلة نكهة المسكة",
           "basePrice": 400,
           "price": 400,
