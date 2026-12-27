@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T17:52:47.599Z",
+  "updatedAt": "2026-12-27T17:55:03.090Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -264,9 +264,9 @@
           "available": true
         },
         {
-          "id": "item-1798393889478-uou",
+          "id": "item-1798394099861-bop",
           "name": "عصير فرش موسمي",
-          "description": "عصير برتقال طازج",
+          "description": "عصير البرتقال الطبيعي الطازج",
           "basePrice": 400,
           "price": 400,
           "offerActive": false,
