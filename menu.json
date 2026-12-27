@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T18:30:44.729Z",
+  "updatedAt": "2026-12-27T18:33:40.930Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -381,8 +381,8 @@
         },
         {
           "id": "item-milkshake",
-          "name": "ميلك شيك شوكولا",
-          "description": "ميلك شيك بارد وكريمي بنكهة الشوكولا",
+          "name": "ميلك شيك ",
+          "description": "ميلك شيك بارد وكريمي بنكهة من اختيارك،فانيل-شوكولا-فريز،،",
           "basePrice": 450,
           "price": 450,
           "offerActive": false,
