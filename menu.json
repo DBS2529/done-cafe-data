@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T17:55:03.090Z",
+  "updatedAt": "2026-12-27T17:56:47.267Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -261,17 +261,6 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/bNjDQBfY/Cubana-Espresso.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1798394099861-bop",
-          "name": "عصير فرش موسمي",
-          "description": "عصير البرتقال الطبيعي الطازج",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "",
           "available": true
         }
       ]
@@ -586,6 +575,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/J4TNghPY/40.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798394204973-iac",
+          "name": "عصير فرش موسمي",
+          "description": "عصير البرتقال الطبيعي الطازج",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
