@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-27T17:44:06.283Z",
+  "updatedAt": "2026-12-27T17:46:12.903Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -647,6 +647,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/dVMQKP33/ajban.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798393565679-t8e",
+          "name": "كروسان سادة",
+          "description": "كروسات طازج",
+          "basePrice": 200,
+          "price": 200,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ]
