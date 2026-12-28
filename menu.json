@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-28T15:22:03.085Z",
+  "updatedAt": "2026-12-28T16:56:05.266Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -19,24 +19,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/3NMGb6X5/2.jpg",
-          "available": true,
-          "options": [
-            {
-              "id": "opt-1798469972537-9z2",
-              "name": "حليب خالي من اللاكتوز",
-              "price": 0
-            },
-            {
-              "id": "opt-1798469988905-mdh",
-              "name": "حليب كامل الدسم",
-              "price": 0
-            },
-            {
-              "id": "opt-1798469994530-xzg",
-              "name": "حليب خالي من الدسم",
-              "price": 0
-            }
-          ]
+          "available": true
         },
         {
           "id": "item-espresso-s",
