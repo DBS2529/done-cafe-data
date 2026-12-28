@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-28T16:56:05.266Z",
+  "updatedAt": "2026-12-28T16:59:38.870Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -263,7 +263,8 @@
           "image": "https://i.postimg.cc/bNjDQBfY/Cubana-Espresso.jpg",
           "available": true
         }
-      ]
+      ],
+      "note": "المشروبات تتضمن حليب كامل الدسم او حليب خالي الدسم او حليب خالي اللاكتوز او حليب نباتي"
     },
     {
       "id": "cat-cold",
@@ -577,7 +578,8 @@
           "image": "https://i.postimg.cc/VsM6KWzB/brtqan.jpg",
           "available": true
         }
-      ]
+      ],
+      "note": "المشروبات تتضمن حليب كامل الدسم او حليب خالي الدسم او حليب خالي اللاكتوز او حليب نباتي"
     },
     {
       "id": "cat-sandwiches",
@@ -660,7 +662,8 @@
           "image": "https://i.postimg.cc/k5tRN3GP/sadh.jpg",
           "available": true
         }
-      ]
+      ],
+      "note": ""
     },
     {
       "id": "cat-sweets",
@@ -699,7 +702,8 @@
           "image": "https://i.postimg.cc/nLXts3C5/kwkyz.jpg",
           "available": false
         }
-      ]
+      ],
+      "note": ""
     },
     {
       "id": "cat-shisha",
@@ -804,7 +808,8 @@
           "image": "https://i.postimg.cc/wjpXjBjt/brbysh.jpg",
           "available": true
         }
-      ]
+      ],
+      "note": ""
     }
   ]
 }
