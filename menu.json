@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-28T15:00:02.830Z",
+  "updatedAt": "2026-12-28T15:10:27.875Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -36,6 +36,10 @@
               "name": "حليب خالي من الدسم",
               "price": 0
             }
+          ],
+          "images": [
+            "https://i.postimg.cc/3NMGb6X5/2.jpg",
+            "https://i.postimg.cc/3NMGb6X5/2.jpg"
           ]
         },
         {
