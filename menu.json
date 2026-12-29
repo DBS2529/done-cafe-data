@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-29T12:46:46.554Z",
+  "updatedAt": "2026-12-29T12:47:32.378Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -47,8 +47,8 @@
           "id": "item-espresso-d",
           "name": "إسبريسو D",
           "description": "دبل شوت إسبريسو مركز",
-          "basePrice": 200,
-          "price": 200,
+          "basePrice": 350,
+          "price": 350,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/FsCrrS6L/3.jpg",
