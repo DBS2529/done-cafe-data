@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-29T12:47:36.253Z",
+  "updatedAt": "2026-12-29T12:49:14.261Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -190,22 +190,11 @@
           "id": "item-cumin-lemon",
           "name": "كمون وليمون",
           "description": "مشروب ساخن من الكمون الطبيعي وشرائح الليمون",
-          "basePrice": 300,
-          "price": 300,
+          "basePrice": 325,
+          "price": 325,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/MK0s1kRB/18.jpg",
-          "available": true
-        },
-        {
-          "id": "item-zhourat",
-          "name": "زهورات طبيعية",
-          "description": "تشكيلة أعشاب وزهورات طبيعية مهدئة",
-          "basePrice": 300,
-          "price": 300,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/KcBQyX9Z/17.jpg",
           "available": true
         },
         {
@@ -217,6 +206,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/7Lm74kcF/19.jpg",
+          "available": true
+        },
+        {
+          "id": "item-zhourat",
+          "name": "زهورات طبيعية",
+          "description": "تشكيلة أعشاب وزهورات طبيعية مهدئة",
+          "basePrice": 300,
+          "price": 300,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/KcBQyX9Z/17.jpg",
           "available": true
         },
         {
