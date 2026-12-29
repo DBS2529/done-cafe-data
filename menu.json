@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-29T08:22:18.703Z",
+  "updatedAt": "2026-12-29T08:25:14.450Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -579,7 +579,7 @@
           "available": true
         }
       ],
-      "note": "المشروبات تتضمن حليب كامل الدسم او حليب خالي الدسم او حليب خالي اللاكتوز او حليب نباتي"
+      "note": "ملاحظة :جميع الاصناف التى تحتوي على الحليب يمكن اختيار الحليب الذي يناسبك(حليب كامل الدسم،حليب خالي الدسم،حليب خالي اللاكتوز ،حليب نباتي)"
     },
     {
       "id": "cat-sandwiches",
