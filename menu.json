@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-29T12:49:17.957Z",
+  "updatedAt": "2026-12-29T12:51:28.153Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -124,8 +124,8 @@
           "id": "item-mocha",
           "name": "موكا",
           "description": "مزيج الإسبريسو مع الشوكولاتة الغنية والحليب المبخر",
-          "basePrice": 325,
-          "price": 325,
+          "basePrice": 400,
+          "price": 400,
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/KjRMjbmj/11.jpg",
