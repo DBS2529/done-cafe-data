@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-29T13:11:55.710Z",
+  "updatedAt": "2026-12-29T13:18:16.044Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -392,6 +392,83 @@
           "available": true
         },
         {
+          "id": "item-1797948107132-xst",
+          "name": "ايس تي فريش دراق",
+          "description": "ايس تي فريش بنكهة الدراق",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/2Sztd33G/38.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1797947996058-czn",
+          "name": "ايس تي فريش ليمون",
+          "description": "ايس تي فريش بنكهة الليمون",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/Qd332XCm/36.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1797948141360-eqf",
+          "name": "ايس تي فريش توت",
+          "description": "ايس تي فريش بنكهة التوت",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/dVsq7sYp/39-1.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1797948069374-une",
+          "name": "ايس تي فريش مانغو",
+          "description": "ايس تي فريش بنكهة المانغو",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/c4QqMVm2/37.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798280265627-mxx",
+          "name": "ليدي سوفت",
+          "description": "مشروب سوفت بخلطة خاصة",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/Vvv6bzn5/42.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798280755130-p3n",
+          "name": "ايس وايت موكا",
+          "description": "مزيج من الاسبريسو والحليب مع الشوكولا البيضاء",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/J4TNghPY/40.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798280618348-27c",
+          "name": "ايس شوكليت",
+          "description": "مشروب الشوكولا الباردة",
+          "basePrice": 450,
+          "price": 450,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/jdCwD44v/41.jpg",
+          "available": true
+        },
+        {
           "id": "item-energy-drink",
           "name": "إنيرجي درينك",
           "description": "مشروب طاقة ريدبول بارد",
@@ -400,6 +477,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/KjbGgC3S/ryd-bwl.jpg",
+          "available": true
+        },
+        {
+          "id": "item-barbican",
+          "name": "بربيكان",
+          "description": "مشروب شعير بربيكان بارد ومنعش بجميع النكهات",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/pXgfxSMV/47.jpg",
           "available": true
         },
         {
@@ -425,17 +513,6 @@
           "available": true
         },
         {
-          "id": "item-seven-up",
-          "name": "سفن أب",
-          "description": "مشروب غازي سفن أب بارد",
-          "basePrice": 350,
-          "price": 350,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/yxyMBRkD/44.jpg",
-          "available": true
-        },
-        {
           "id": "item-seven-up-splash",
           "name": "سفن سبلاش",
           "description": "سفن أب منعش مع إضافات وثلج",
@@ -444,6 +521,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/BbkzcCLH/35.jpg",
+          "available": true
+        },
+        {
+          "id": "item-seven-up",
+          "name": "سفن أب",
+          "description": "مشروب غازي سفن أب بارد",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "https://i.postimg.cc/yxyMBRkD/44.jpg",
           "available": true
         },
         {
@@ -477,94 +565,6 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/MKLYtXvr/48.jpg",
-          "available": true
-        },
-        {
-          "id": "item-barbican",
-          "name": "بربيكان",
-          "description": "مشروب شعير بربيكان بارد ومنعش بجميع النكهات",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/pXgfxSMV/47.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1797947996058-czn",
-          "name": "ايس تي فريش ليمون",
-          "description": "ايس تي فريش بنكهة الليمون",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/Qd332XCm/36.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1797948069374-une",
-          "name": "ايس تي فريش مانغو",
-          "description": "ايس تي فريش بنكهة المانغو",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/c4QqMVm2/37.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1797948107132-xst",
-          "name": "ايس تي فريش دراق",
-          "description": "ايس تي فريش بنكهة الدراق",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/2Sztd33G/38.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1797948141360-eqf",
-          "name": "ايس تي فريش توت",
-          "description": "ايس تي فريش بنكهة التوت",
-          "basePrice": 400,
-          "price": 400,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/dVsq7sYp/39-1.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1798280265627-mxx",
-          "name": "ليدي سوفت",
-          "description": "مشروب سوفت بخلطة خاصة",
-          "basePrice": 450,
-          "price": 450,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/Vvv6bzn5/42.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1798280618348-27c",
-          "name": "ايس شوكليت",
-          "description": "مشروب الشوكولا الباردة",
-          "basePrice": 450,
-          "price": 450,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/jdCwD44v/41.jpg",
-          "available": true
-        },
-        {
-          "id": "item-1798280755130-p3n",
-          "name": "ايس وايت موكا",
-          "description": "مزيج من الاسبريسو والحليب مع الشوكولا البيضاء",
-          "basePrice": 450,
-          "price": 450,
-          "offerActive": false,
-          "discountPercent": 0,
-          "image": "https://i.postimg.cc/J4TNghPY/40.jpg",
           "available": true
         },
         {
