@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-30T12:30:43.636Z",
+  "updatedAt": "2026-12-30T12:31:22.009Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -270,6 +270,17 @@
           "basePrice": 350,
           "price": 350,
           "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
+        },
+        {
+          "id": "item-1798633879043-rmr",
+          "name": "شاي كركدية",
+          "description": "شاي كركديه الطبيعية الساخنة",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": true,
           "discountPercent": 0,
           "image": "",
           "available": true
