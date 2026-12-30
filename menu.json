@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-30T12:31:22.009Z",
+  "updatedAt": "2026-12-30T12:32:17.040Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -599,6 +599,17 @@
           "discountPercent": 0,
           "image": "https://i.postimg.cc/VsM6KWzB/brtqan.jpg",
           "available": false
+        },
+        {
+          "id": "item-1798633934829-55i",
+          "name": "شاي كركديه المثلجة",
+          "description": "شاي كركدية الطبيعية المنعشة",
+          "basePrice": 400,
+          "price": 400,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
+          "available": true
         }
       ],
       "note": "ملاحظة :جميع الاصناف التى تحتوي على الحليب يمكن اختيار الحليب الذي يناسبك(حليب كامل الدسم،حليب خالي الدسم،حليب خالي اللكتوز ،حليب نباتي)"
