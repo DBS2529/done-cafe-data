@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-30T12:32:17.040Z",
+  "updatedAt": "2026-12-30T12:55:10.642Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -466,7 +466,7 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/Vvv6bzn5/42.jpg",
-          "available": true
+          "available": false
         },
         {
           "id": "item-1798280755130-p3n",
