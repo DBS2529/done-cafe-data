@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-29T14:59:11.007Z",
+  "updatedAt": "2026-12-30T12:30:43.636Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -261,6 +261,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/g2cVtpGt/20.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798633841769-nck",
+          "name": "شوربة العدس",
+          "description": "شوربة العدس الساخنة الشهية",
+          "basePrice": 350,
+          "price": 350,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ],
