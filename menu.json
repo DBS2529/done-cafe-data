@@ -4,7 +4,7 @@
   "whatsappNumber": "963944418771",
   "instagramUrl": "https://www.instagram.com/done.cafe_snack?lqvp=bzJ3dHpnZGFjN2Rh",
   "deliveryFee": 200,
-  "updatedAt": "2026-12-30T12:55:10.642Z",
+  "updatedAt": "2026-12-30T12:58:22.576Z",
   "categories": [
     {
       "id": "cat-hot",
@@ -733,6 +733,17 @@
           "offerActive": false,
           "discountPercent": 0,
           "image": "https://i.postimg.cc/nLXts3C5/kwkyz.jpg",
+          "available": true
+        },
+        {
+          "id": "item-1798635499199-72n",
+          "name": "فوندون",
+          "description": "كيك الشوكولا الدافئة",
+          "basePrice": 500,
+          "price": 500,
+          "offerActive": false,
+          "discountPercent": 0,
+          "image": "",
           "available": true
         }
       ],
